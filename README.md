@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Felipe&fontSize=82&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Java%20%C2%B7%20JavaScript%20%C2%B7%20SQL%20Server&descSize=18&descAlignY=58&descColor=e94560" alt="Felipe — Full-Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&descColor=e94560"/>
 
 </div>
 
